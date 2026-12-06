@@ -162,6 +162,19 @@ const components = [
     ],
   },
   {
+    title: "نوافذ القارب (ريلز)",
+    icon: "sicon-image",
+    name: "fish-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من القارب", "From the boat"], title: ["لقطات من البحر", "Clips from the sea"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/4828286/4828286-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4828286/pexels-photo-4828286.jpeg?auto=compress&cs=tinysrgb&w=600", ["الرمي", "The cast"], ["من الشاطئ", "From the shore"], ["خطة الصيد", "Trip planner"], "#plan"],
+        ["https://videos.pexels.com/video-files/10412725/10412725-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/10412725/pexels-photo-10412725.jpeg?auto=compress&cs=tinysrgb&w=600", ["البكرة", "The reel"], ["لفّ الخيط", "Winding in"], ["الخيوط", "Lines"], "#line"],
+        ["https://videos.pexels.com/video-files/10704087/10704087-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/10704087/pexels-photo-10704087.jpeg?auto=compress&cs=tinysrgb&w=600", ["الصيدة", "The catch"], ["على القارب", "On deck"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/11483994/11483994-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/11483994/pexels-photo-11483994.jpeg?auto=compress&cs=tinysrgb&w=600", ["الغروب", "Sunset"], ["آخر رمية", "Last cast"], ["الصندوق", "Tackle"], "#tackle"],
+      ] }),
+  },
+  {
     title: "أسئلة الصيد",
     icon: "sicon-help",
     name: "fish-faq",
@@ -229,6 +242,13 @@ const components = [
     }),
   },
   {
+    title: "رسالة في زجاجة (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "fish-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["وصلت مع الموج", "Washed up with the tide"], title: ["خصم على عدة الرحلة", "Off your trip kit"], text: ["استخدم الكود ونركّب الخيط على بكرتك مجاناً.", "Use the code and we spool your reel for free."], percent: ["١٥٪", "15%"], code: "CATCH15", note: ["على الطلبات فوق ١٥٠ ر.س.", "On orders over SAR 150."], button: ["جهّز رحلتك", "Gear up"], image: IMG.sunset }),
+  },
+  {
     title: "فوتر الأعماق",
     icon: "sicon-store",
     name: "deep-footer",
@@ -245,26 +265,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن معدات الصيد", "Hello, I have a question about fishing gear"],
       waBg: "#0a7d8c", waInk: "#ffffff", topBg: "#ff7b39", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "نوافذ القارب (ريلز)",
-    icon: "sicon-image",
-    name: "fish-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من القارب", "From the boat"], title: ["لقطات من البحر", "Clips from the sea"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/4828286/4828286-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4828286/pexels-photo-4828286.jpeg?auto=compress&cs=tinysrgb&w=600", ["الرمي", "The cast"], ["من الشاطئ", "From the shore"], ["خطة الصيد", "Trip planner"], "#plan"],
-        ["https://videos.pexels.com/video-files/10412725/10412725-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/10412725/pexels-photo-10412725.jpeg?auto=compress&cs=tinysrgb&w=600", ["البكرة", "The reel"], ["لفّ الخيط", "Winding in"], ["الخيوط", "Lines"], "#line"],
-        ["https://videos.pexels.com/video-files/10704087/10704087-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/10704087/pexels-photo-10704087.jpeg?auto=compress&cs=tinysrgb&w=600", ["الصيدة", "The catch"], ["على القارب", "On deck"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/11483994/11483994-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/11483994/pexels-photo-11483994.jpeg?auto=compress&cs=tinysrgb&w=600", ["الغروب", "Sunset"], ["آخر رمية", "Last cast"], ["الصندوق", "Tackle"], "#tackle"],
-      ] }),
-  },
-  {
-    title: "رسالة في زجاجة (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "fish-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["وصلت مع الموج", "Washed up with the tide"], title: ["خصم على عدة الرحلة", "Off your trip kit"], text: ["استخدم الكود ونركّب الخيط على بكرتك مجاناً.", "Use the code and we spool your reel for free."], percent: ["١٥٪", "15%"], code: "CATCH15", note: ["على الطلبات فوق ١٥٠ ر.س.", "On orders over SAR 150."], button: ["جهّز رحلتك", "Gear up"], image: IMG.sunset }),
   },
 ];
 
