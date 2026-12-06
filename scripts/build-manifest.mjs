@@ -276,7 +276,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-fishing-landing",
-  name: { ar: "مجموعة معدات الصيد", en: "Fishing gear" },
+  name: { ar: "مجموعة معدات الصيد", en: "Saji Fishing gear" },
   description: {
     ar: "صفحتا هبوط لمتاجر معدات الصيد. صنّارة تعرض خطة الصيد حسب السمكة وقوة الخيط ودليل العقد وصندوق العدة ولوحة المد والجزر، ومرسى تختصر الطريق إلى العدة والمد والآراء.",
     en: "Two landing pages for fishing stores. Sannara plans the kit by fish, sizes the line, teaches knots and shows the tackle box and tide board. Marsa goes straight to tackle, tides and reviews.",
